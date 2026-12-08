@@ -3,7 +3,7 @@ from elasticsearch.helpers import bulk
 
 class ElasticsearchTool:
     def __init__(self, ):
-        es_host = "http://111.229.40.64:9200"
+        es_host = "http://114.132.200.91:9200"
 
         # 用户名和密码
         username = "elastic"

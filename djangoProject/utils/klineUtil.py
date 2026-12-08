@@ -33,7 +33,7 @@ from djangoProject.utils.number_string_format import str_to_num
 
 def calculate_minuter_kline(tickArr, minute):
     #请求river数据
-    url = "http://111.229.40.64:9002/river/timeInterval/getTimeList"
+    url = "http://114.132.200.91:9002/river/timeInterval/getTimeList"
 
     # 要发送的数据对象
     data = {

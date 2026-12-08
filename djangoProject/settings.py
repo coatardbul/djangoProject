@@ -24,7 +24,7 @@ SECRET_KEY = 'django-insecure--7nb4m@9yf+6@mb(61js!jf3#e1rvsd%mg(!qm1a$h^8d3z49m
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["43.142.151.181",'111.229.40.64', "localhost","127.0.0.1"]
+ALLOWED_HOSTS = ["43.142.151.181",'114.132.200.91', "localhost","127.0.0.1"]
 
 
 # Application definition
@@ -80,7 +80,7 @@ DATABASES = {
         'NAME': 'stock',  # 你的数据库名
         'USER': 'root',  # 你的数据库用户名
         'PASSWORD': 'Dream1226.27!',  # 你的数据库密码
-        'HOST': '111.229.40.64',  # 你的数据库主机
+        'HOST': '114.132.200.91',  # 你的数据库主机
         'PORT': '3306',  # 你的数据库端口
     }
 }
@@ -151,11 +151,11 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CACHES = {
     "default": {
         "BACKEND": "django_redis.cache.RedisCache",
-        "LOCATION": "redis://111.229.40.64:6399",     # 集群换行即可
+        "LOCATION": "redis://114.132.200.91:6399",     # 集群换行即可
         "OPTIONS": {
             "CLIENT_CLASS": "django_redis.client.DefaultClient",
             "CONNECTION_POOL_KWARGS": {"max_connections": 100},
-            # "PASSWORD": "密码",
+            "PASSWORD": "Dream1226.27!",
             "DECODE_RESPONSES": True
         }
     },
